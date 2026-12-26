@@ -1,0 +1,15 @@
+{
+  "key.category.pocketstack.general": "PocketStack",
+  "key.pocketstack.quick_stack": "Quick Stack to Nearby Containers",
+  "gui.pocketstack.quick_stack.title": "Quick Stack",
+  "pocketstack.button.quick_stack.tooltip": "Quick Stack to Nearby Containers",
+  "gui.pocketstack.quick_stack.tooltip": "Quick Stack to Nearby Containers",
+  "gui.pocketstack.quick_stack.tooltip_hint": "Alt + Click slots to pin or unpin them",
+  "gui.pocketstack.slot_pin.pinned": "Pinned Slot",
+  "gui.pocketstack.slot_pin.hint": "Protected from Quick Stack and accidental drops",
+  "message.pocketstack.stacked": "Quick Stacked %s items into %s nearby containers.",
+  "message.pocketstack.stacked_single": "Quick Stacked %s items into 1 nearby container.",
+  "message.pocketstack.nothing_to_stack": "No matching items to Quick Stack nearby.",
+  "message.pocketstack.drop_blocked": "Slot is pinned (Alt + Click to unpin).",
+  "message.pocketstack.cooldown": "Quick Stack is cooling down."
+}

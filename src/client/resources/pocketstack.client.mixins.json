@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "io.github.eps0labs.pocketstack.client.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "MultiPlayerGameModeMixin",
+    "SlotWidgetMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

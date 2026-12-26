@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "pocketstack",
+  "version": "${version}",
+  "name": "PocketStack",
+  "description": "Quick Stack matching items to nearby containers with Terraria-style slot pinning and smooth flying item visuals.",
+  "authors": [
+    "EpsilonZero Labs"
+  ],
+    "contact": {
+    "homepage": "https://github.com/eps0-labs/PocketStack",
+    "sources": "https://github.com/eps0-labs/PocketStack",
+    "issues": "https://github.com/eps0-labs/PocketStack/issues"
+  },
+  "license": "CC0-1.0",
+  "icon": "assets/pocketstack/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "io.github.eps0labs.pocketstack.PocketStack"
+    ],
+    "client": [
+      "io.github.eps0labs.pocketstack.client.PocketStackClient"
+    ]
+  },
+  "mixins": [
+    "pocketstack.mixins.json",
+    {
+      "config": "pocketstack.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

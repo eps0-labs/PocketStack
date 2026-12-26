@@ -1,0 +1,55 @@
+# EpsilonZero Labs — Baseline .gitignore
+
+# Secrets & local OPSEC files (NEVER commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+*credentials*.json
+*secret*.json
+.opsec-blocklist.local
+
+# OS junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE & Editor user metadata (often leaks local paths or OS usernames)
+.idea/
+*.iml
+.vscode/
+*.code-workspace
+.eclipse/
+.settings/
+.classpath
+.project
+
+# Logs & crash dumps (often contain absolute local paths)
+*.log
+logs/
+hs_err_pid*.log
+replay_pid*.log
+crash-reports/
+
+# Build & cache directories (multi-stack)
+build/
+out/
+target/
+dist/
+bin/
+.gradle/
+run/
+.kotlin/
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+cmake-build-*/
+logs/
+run/

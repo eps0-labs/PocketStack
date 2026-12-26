@@ -1,0 +1,15 @@
+{
+  "key.category.pocketstack.general": "PocketStack",
+  "key.pocketstack.quick_stack": "Szybkie odkładanie do pobliskich skrzyń",
+  "gui.pocketstack.quick_stack.title": "Szybkie odkładanie",
+  "pocketstack.button.quick_stack.tooltip": "Szybkie odkładanie do pobliskich skrzyń",
+  "gui.pocketstack.quick_stack.tooltip": "Szybkie odkładanie do pobliskich skrzyń",
+  "gui.pocketstack.quick_stack.tooltip_hint": "Alt + Klik na slocie przypina lub odpina slot",
+  "gui.pocketstack.slot_pin.pinned": "Przypięty slot",
+  "gui.pocketstack.slot_pin.hint": "Chroniony przed szybkim odkładaniem i przypadkowym wyrzuceniem",
+  "message.pocketstack.stacked": "Odłożono %s przedmiotów do %s pobliskich pojemników.",
+  "message.pocketstack.stacked_single": "Odłożono %s przedmiotów do 1 pobliskiego pojemnika.",
+  "message.pocketstack.nothing_to_stack": "Brak pasujących przedmiotów do odłożenia w pobliżu.",
+  "message.pocketstack.drop_blocked": "Slot jest przypięty (Alt + Klik, aby odpiąć).",
+  "message.pocketstack.cooldown": "Chwila przerwy przed kolejnym użyciem."
+}
